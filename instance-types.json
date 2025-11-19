@@ -1,0 +1,6158 @@
+[
+  {
+    "name": "m6i.xlarge",
+    "offerings": [
+      {
+        "Price": 0.0768,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.0768,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "16Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6i.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.1536,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1536,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6i.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.3072,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.3072,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6i.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.6144,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.6144,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "128Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6i.12xlarge",
+    "offerings": [
+      {
+        "Price": 0.9216,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.9216,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "192Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6i.16xlarge",
+    "offerings": [
+      {
+        "Price": 1.2288,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.2288,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "64",
+      "memory": "256Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6i.24xlarge",
+    "offerings": [
+      {
+        "Price": 1.8432,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.8432,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "96",
+      "memory": "384Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6a.xlarge",
+    "offerings": [
+      {
+        "Price": 0.0691,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.0691,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "16Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6a.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.1382,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1382,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6a.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.2765,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.2765,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6a.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.5530,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.5530,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "128Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6a.12xlarge",
+    "offerings": [
+      {
+        "Price": 0.8295,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.8295,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "192Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6a.24xlarge",
+    "offerings": [
+      {
+        "Price": 1.6590,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.6590,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "96",
+      "memory": "384Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7i.xlarge",
+    "offerings": [
+      {
+        "Price": 0.0806,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.0806,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "16Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7i.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.1613,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1613,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7i.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.3226,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.3226,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7i.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.6452,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.6452,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "128Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7i.12xlarge",
+    "offerings": [
+      {
+        "Price": 0.9678,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.9678,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "192Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7i.16xlarge",
+    "offerings": [
+      {
+        "Price": 1.2904,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.2904,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "64",
+      "memory": "256Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7i.24xlarge",
+    "offerings": [
+      {
+        "Price": 1.9356,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.9356,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "96",
+      "memory": "384Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7a.xlarge",
+    "offerings": [
+      {
+        "Price": 0.0726,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.0726,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "16Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7a.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.1451,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1451,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7a.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.2903,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.2903,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7a.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.5806,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.5806,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "128Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7a.12xlarge",
+    "offerings": [
+      {
+        "Price": 0.8709,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.8709,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "192Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7a.24xlarge",
+    "offerings": [
+      {
+        "Price": 1.7418,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.7418,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "96",
+      "memory": "384Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6g.xlarge",
+    "offerings": [
+      {
+        "Price": 0.0616,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.0616,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "16Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6g.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.1232,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1232,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6g.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.2464,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.2464,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6g.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.4928,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.4928,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "128Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6g.12xlarge",
+    "offerings": [
+      {
+        "Price": 0.7392,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.7392,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "192Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m6g.16xlarge",
+    "offerings": [
+      {
+        "Price": 0.9856,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.9856,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "64",
+      "memory": "256Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7g.xlarge",
+    "offerings": [
+      {
+        "Price": 0.0650,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.0650,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "16Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7g.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.1299,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1299,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7g.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.2598,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.2598,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7g.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.5196,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.5196,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "128Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7g.12xlarge",
+    "offerings": [
+      {
+        "Price": 0.7794,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.7794,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "192Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "m7g.16xlarge",
+    "offerings": [
+      {
+        "Price": 1.0392,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.0392,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "64",
+      "memory": "256Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6i.xlarge",
+    "offerings": [
+      {
+        "Price": 0.0680,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.0680,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "8Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6i.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.1360,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1360,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "16Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6i.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.2720,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.2720,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6i.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.5440,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.5440,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6i.12xlarge",
+    "offerings": [
+      {
+        "Price": 0.8160,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.8160,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "96Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6i.16xlarge",
+    "offerings": [
+      {
+        "Price": 1.0880,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.0880,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "64",
+      "memory": "128Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6i.24xlarge",
+    "offerings": [
+      {
+        "Price": 1.6320,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.6320,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "96",
+      "memory": "192Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6a.xlarge",
+    "offerings": [
+      {
+        "Price": 0.0612,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.0612,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "8Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6a.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.1224,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1224,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "16Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6a.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.2448,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.2448,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6a.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.4896,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.4896,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6a.12xlarge",
+    "offerings": [
+      {
+        "Price": 0.7344,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.7344,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "96Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6a.24xlarge",
+    "offerings": [
+      {
+        "Price": 1.4688,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.4688,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "96",
+      "memory": "192Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7i.xlarge",
+    "offerings": [
+      {
+        "Price": 0.0714,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.0714,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "8Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7i.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.1428,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1428,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "16Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7i.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.2856,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.2856,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7i.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.5712,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.5712,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7i.12xlarge",
+    "offerings": [
+      {
+        "Price": 0.8568,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.8568,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "96Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7i.16xlarge",
+    "offerings": [
+      {
+        "Price": 1.1424,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.1424,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "64",
+      "memory": "128Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7i.24xlarge",
+    "offerings": [
+      {
+        "Price": 1.7136,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.7136,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "96",
+      "memory": "192Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7a.xlarge",
+    "offerings": [
+      {
+        "Price": 0.0643,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.0643,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "8Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7a.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.1285,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1285,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "16Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7a.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.2571,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.2571,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7a.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.5142,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.5142,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7a.12xlarge",
+    "offerings": [
+      {
+        "Price": 0.7713,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.7713,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "96Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7a.24xlarge",
+    "offerings": [
+      {
+        "Price": 1.5426,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.5426,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "96",
+      "memory": "192Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6g.xlarge",
+    "offerings": [
+      {
+        "Price": 0.0544,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.0544,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "8Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6g.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.1088,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1088,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "16Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6g.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.2176,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.2176,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6g.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.4352,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.4352,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6g.12xlarge",
+    "offerings": [
+      {
+        "Price": 0.6528,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.6528,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "96Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c6g.16xlarge",
+    "offerings": [
+      {
+        "Price": 0.8704,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.8704,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "64",
+      "memory": "128Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7g.xlarge",
+    "offerings": [
+      {
+        "Price": 0.0576,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.0576,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "8Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7g.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.1152,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1152,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "16Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7g.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.2304,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.2304,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7g.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.4608,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.4608,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7g.12xlarge",
+    "offerings": [
+      {
+        "Price": 0.6912,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.6912,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "96Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "c7g.16xlarge",
+    "offerings": [
+      {
+        "Price": 0.9216,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.9216,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "64",
+      "memory": "128Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6i.xlarge",
+    "offerings": [
+      {
+        "Price": 0.1008,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1008,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6i.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.2016,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.2016,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6i.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.4032,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.4032,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "128Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6i.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.8064,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.8064,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "256Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6i.12xlarge",
+    "offerings": [
+      {
+        "Price": 1.2096,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.2096,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "384Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6i.16xlarge",
+    "offerings": [
+      {
+        "Price": 1.6128,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.6128,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "64",
+      "memory": "512Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6i.24xlarge",
+    "offerings": [
+      {
+        "Price": 2.4192,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 2.4192,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "96",
+      "memory": "768Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6a.xlarge",
+    "offerings": [
+      {
+        "Price": 0.0907,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.0907,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6a.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.1814,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1814,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6a.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.3629,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.3629,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "128Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6a.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.7258,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.7258,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "256Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6a.12xlarge",
+    "offerings": [
+      {
+        "Price": 1.0887,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.0887,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "384Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6a.24xlarge",
+    "offerings": [
+      {
+        "Price": 2.1774,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 2.1774,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "96",
+      "memory": "768Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7i.xlarge",
+    "offerings": [
+      {
+        "Price": 0.1058,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1058,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7i.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.2117,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.2117,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7i.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.4234,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.4234,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "128Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7i.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.8468,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.8468,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "256Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7i.12xlarge",
+    "offerings": [
+      {
+        "Price": 1.2702,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.2702,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "384Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7i.16xlarge",
+    "offerings": [
+      {
+        "Price": 1.6936,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.6936,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "64",
+      "memory": "512Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7i.24xlarge",
+    "offerings": [
+      {
+        "Price": 2.5404,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 2.5404,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "96",
+      "memory": "768Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7a.xlarge",
+    "offerings": [
+      {
+        "Price": 0.0952,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.0952,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7a.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.1904,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1904,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7a.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.3808,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.3808,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "128Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7a.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.7616,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.7616,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "256Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7a.12xlarge",
+    "offerings": [
+      {
+        "Price": 1.1424,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.1424,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "384Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7a.24xlarge",
+    "offerings": [
+      {
+        "Price": 2.2848,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 2.2848,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "amd64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "96",
+      "memory": "768Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6g.xlarge",
+    "offerings": [
+      {
+        "Price": 0.0806,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.0806,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6g.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.1613,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1613,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6g.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.3226,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.3226,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "128Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6g.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.6452,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.6452,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "256Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6g.12xlarge",
+    "offerings": [
+      {
+        "Price": 0.9678,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.9678,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "384Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r6g.16xlarge",
+    "offerings": [
+      {
+        "Price": 1.2904,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.2904,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "64",
+      "memory": "512Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7g.xlarge",
+    "offerings": [
+      {
+        "Price": 0.0853,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.0853,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "4",
+      "memory": "32Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7g.2xlarge",
+    "offerings": [
+      {
+        "Price": 0.1706,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.1706,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "8",
+      "memory": "64Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7g.4xlarge",
+    "offerings": [
+      {
+        "Price": 0.3411,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.3411,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "16",
+      "memory": "128Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7g.8xlarge",
+    "offerings": [
+      {
+        "Price": 0.6822,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 0.6822,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "32",
+      "memory": "256Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7g.12xlarge",
+    "offerings": [
+      {
+        "Price": 1.0233,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.0233,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "48",
+      "memory": "384Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  },
+  {
+    "name": "r7g.16xlarge",
+    "offerings": [
+      {
+        "Price": 1.3644,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1a"
+            ]
+          }
+        ]
+      },
+      {
+        "Price": 1.3644,
+        "Available": true,
+        "Requirements": [
+          {
+            "key": "karpenter.sh/capacity-type",
+            "operator": "In",
+            "values": [
+              "spot"
+            ]
+          },
+          {
+            "key": "topology.kubernetes.io/zone",
+            "operator": "In",
+            "values": [
+              "us-east-1b"
+            ]
+          }
+        ]
+      }
+    ],
+    "architecture": "arm64",
+    "operatingSystems": [
+      "linux"
+    ],
+    "resources": {
+      "cpu": "64",
+      "memory": "512Gi",
+      "ephemeral-storage": "118Gi"
+    }
+  }
+]

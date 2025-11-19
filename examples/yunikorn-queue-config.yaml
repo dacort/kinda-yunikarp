@@ -1,0 +1,32 @@
+# Example YuniKorn queue configuration with resource limits
+# Apply this to configure custom queues and resource limits
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: yunikorn-configs
+  namespace: yunikorn
+data:
+  queues.yaml: |
+    partitions:
+      - name: default
+        nodesortpolicy: binpacking
+        queues:
+          - name: root
+            submitacl: "*"
+            queues:
+              - name: production
+                resources:
+                  max:
+                    memory: 50G
+                    vcore: 50
+              - name: development
+                resources:
+                  max:
+                    memory: 30G
+                    vcore: 30
+              - name: default
+                resources:
+                  max:
+                    memory: 20G
+                    vcore: 20

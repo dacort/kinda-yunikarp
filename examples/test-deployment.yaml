@@ -1,0 +1,46 @@
+# Test deployment that triggers Karpenter autoscaling with YuniKorn
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: test-autoscaling
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: test-workload
+  namespace: test-autoscaling
+spec:
+  replicas: 5
+  selector:
+    matchLabels:
+      app: test-workload
+  template:
+    metadata:
+      labels:
+        app: test-workload
+        applicationId: "test-app-001"
+        queue: "root.default"
+    spec:
+      schedulerName: yunikorn
+      # Tolerate KWOK nodes so pods can be scheduled on fake nodes
+      tolerations:
+      - key: kwok.x-k8s.io/node
+        operator: Exists
+        effect: NoSchedule
+      # Exclude the real worker node - only schedule on KWOK simulated nodes
+      affinity:
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+            - matchExpressions:
+              - key: node-role
+                operator: NotIn
+                values:
+                - real
+      containers:
+      - name: pause
+        image: public.ecr.aws/eks-distro/kubernetes/pause:3.7
+        resources:
+          requests:
+            cpu: "1"
+            memory: "1Gi"

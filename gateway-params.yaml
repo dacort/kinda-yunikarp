@@ -1,0 +1,15 @@
+apiVersion: gateway.kgateway.dev/v1alpha1
+kind: GatewayParameters
+metadata:
+  name: kgateway-params
+  namespace: kgateway-system
+spec:
+  kube:
+    podTemplate:
+      extraVolumes:
+      - name: tmp
+        emptyDir: {}
+    envoyContainer:
+      extraVolumeMounts:
+      - name: tmp
+        mountPath: /tmp

@@ -1,0 +1,85 @@
+# Larger autoscaling test to demonstrate Karpenter scaling multiple nodes
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: autoscale-demo
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: memory-intensive-app
+  namespace: autoscale-demo
+spec:
+  replicas: 100
+  selector:
+    matchLabels:
+      app: memory-app
+  template:
+    metadata:
+      labels:
+        app: memory-app
+        applicationId: "memory-app-001"
+        queue: "root.default"
+    spec:
+      schedulerName: yunikorn
+      tolerations:
+      - key: kwok.x-k8s.io/node
+        operator: Exists
+        effect: NoSchedule
+      # Exclude the real worker node - only schedule on KWOK simulated nodes
+      affinity:
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+            - matchExpressions:
+              - key: node-role
+                operator: NotIn
+                values:
+                - real
+      containers:
+      - name: pause
+        image: public.ecr.aws/eks-distro/kubernetes/pause:3.7
+        resources:
+          requests:
+            cpu: "2"
+            memory: "4Gi"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cpu-intensive-app
+  namespace: autoscale-demo
+spec:
+  replicas: 10
+  selector:
+    matchLabels:
+      app: cpu-app
+  template:
+    metadata:
+      labels:
+        app: cpu-app
+        applicationId: "cpu-app-001"
+        queue: "root.default"
+    spec:
+      schedulerName: yunikorn
+      tolerations:
+      - key: kwok.x-k8s.io/node
+        operator: Exists
+        effect: NoSchedule
+      # Exclude the real worker node - only schedule on KWOK simulated nodes
+      affinity:
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+            - matchExpressions:
+              - key: node-role
+                operator: NotIn
+                values:
+                - real
+      containers:
+      - name: pause
+        image: public.ecr.aws/eks-distro/kubernetes/pause:3.7
+        resources:
+          requests:
+            cpu: "4"
+            memory: "2Gi"
