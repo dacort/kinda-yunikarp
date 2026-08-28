@@ -507,11 +507,18 @@ GRAFANA_PASSWORD=$(kubectl get secret prometheus-grafana -n monitoring -o jsonpa
 kubectl port-forward -n monitoring svc/prometheus-grafana 3000:80 &
 PF_PID=$!
 
-# Import dashboard
-curl -X POST \
+# Import dashboard (cluster-overview.json is a raw dashboard model, so wrap it
+# in the {"dashboard": ...} envelope the API expects)
+{
+  printf '{"dashboard":'
+  cat dashboards/cluster-overview.json
+  printf ',"overwrite":true,"folderUid":""}'
+} | curl -X POST \
   -H "Content-Type: application/json" \
-  -d @dashboards/cluster-overview.json \
+  -d @- \
   http://admin:${GRAFANA_PASSWORD}@localhost:3000/api/dashboards/db
+
+# Or, in the Grafana UI: Dashboards -> New -> Import -> upload dashboards/cluster-overview.json
 
 # Kill port-forward
 kill $PF_PID
