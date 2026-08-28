@@ -489,12 +489,18 @@ import_grafana_dashboard() {
     # Wait for port-forward to be ready
     sleep 5
 
-    # Import dashboard using Grafana API
+    # Import dashboard using Grafana API.
+    # The file is a raw dashboard model, so wrap it in the {"dashboard": ...}
+    # envelope that /api/dashboards/db expects and set overwrite for re-runs.
     log_info "Uploading dashboard to Grafana..."
-    curl -f -s -X POST \
+    {
+        printf '{"dashboard":'
+        cat dashboards/cluster-overview.json
+        printf ',"overwrite":true,"folderUid":""}'
+    } | curl -f -s -X POST \
         -H "Content-Type: application/json" \
-        -d @dashboards/cluster-overview.json \
-        http://admin:${GRAFANA_PASSWORD}@localhost:3000/api/dashboards/import \
+        -d @- \
+        http://admin:${GRAFANA_PASSWORD}@localhost:3000/api/dashboards/db \
         > /dev/null 2>&1 || log_warn "Failed to import dashboard, you can import it manually later"
 
     # Kill port-forward
